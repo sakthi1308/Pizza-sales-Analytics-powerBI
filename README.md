@@ -136,15 +136,15 @@ Pizza-Sales-Analytics/
 
 If you have feedback or suggestions, feel free to connect.
 
-Name: praveen k
+Name: Sakthi perumal
 
-phone: 8825870266
+phone: 7339139975
 
-Email: praveenkicha01@gmail.com
+Email: perumalsakthi725@gmail.com
 
-GitHub: https://github.com/Praveenmarshal
+GitHub: 
 
-LinkedIn: https://www.linkedin.com/in/praveen-kannan-6862382a2
+LinkedIn: 
 
 ## ⭐ If you like this project
 
