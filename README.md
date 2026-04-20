@@ -142,9 +142,9 @@ phone: 7339139975
 
 Email: perumalsakthi725@gmail.com
 
-GitHub: 
+GitHub: https://github.com/sakthi1308
 
-LinkedIn: 
+LinkedIn: https://www.linkedin.com/in/sakthi-perumal-b62918365?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ## ⭐ If you like this project
 
